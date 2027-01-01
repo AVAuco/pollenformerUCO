@@ -51,11 +51,11 @@ jobs:
           # The commit CI checked, even if main has moved since.
           ref: ${{ github.event.workflow_run.head_sha || github.sha }}
           persist-credentials: false
-      - uses: jdx/mise-action@f5be966e4a917d54244728e6a5fdcd1d93a35e6c # v5.2.6
+      - uses: jdx/mise-action@52c224d3fd1306f28093070a2459b5ad26d3fcf7 # v5.8.0
         with:
           version: ${{ env.MISE_VERSION }}
       - run: mise run hf:space:stage
-      - uses: huggingface/hub-sync@fdffea8e04104d0bd4e3181c5feb3025f0433ff5 # v0.3.0
+      - uses: huggingface/hub-sync@0a256d5f9129c1073dcd6ed93daf1a501cf98462 # v0.4.0
         with:
           github_repo_id: ${{ github.repository }}
           huggingface_repo_id: ${{ env.SPACE_ID }}
