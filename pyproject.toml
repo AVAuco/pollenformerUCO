@@ -3,7 +3,7 @@
 
 [build-system]
 # Keep in sync with uv in mise.toml.
-requires = ["uv_build>=0.13.6,<0.14"]
+requires = ["uv_build>=0.13.6,<0.15"]
 build-backend = "uv_build"
 
 [project]
